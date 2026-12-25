@@ -6,4 +6,9 @@ class SavingsAccount(BankAccount):
         self.interest_rate=interest_rate
 
     def add_interest(self):
-        pass
+        self.balance+=self.interest_rate*self.balance
+
+    def withdraw(self, amount):
+        if self.balance - amount < 50:
+            raise ValueError("You cannot make this withdrawal")
+        super().withdraw(amount)

@@ -17,11 +17,3 @@ class BankAccount:
             self.balance-=amount
 
 
-account=BankAccount("Ama",100)
-
-try:
-    account.deposit(-500)
-except ValueError as error:
-    print(error)
-
-print(account.balance)
